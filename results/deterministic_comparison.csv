@@ -1,0 +1,5 @@
+metric,greenfield,adaptive_reuse,adaptive_minus_greenfield
+total_cost,9020.0,5730.0,-3290.0
+carbon_tonnes,140.0,75.0,-65.0
+carbon_cost,7000.0,3750.0,-3250.0
+delay_cost,120.0,170.0,50.0

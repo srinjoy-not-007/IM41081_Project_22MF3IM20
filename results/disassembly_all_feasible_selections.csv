@@ -1,0 +1,45 @@
+selection,recovery_cost,reuse_value,carbon_benefit,risk_penalty,objective
+"Structural steel beams, Facade panels, Raised floor system",295,550,77,50,4055.0
+"Structural steel beams, Facade panels, Interior doors, Lighting fixtures",270,525,76,47,4008.0
+"Structural steel beams, Facade panels, Interior doors",245,480,70,43,3692.0
+"Structural steel beams, Interior doors, Lighting fixtures, Raised floor system",265,515,69,41,3659.0
+"Structural steel beams, Facade panels, Lighting fixtures",235,455,68,42,3578.0
+"Structural steel beams, Mechanical equipment, Interior doors",295,540,66,55,3490.0
+"Structural steel beams, Mechanical equipment, Lighting fixtures",285,515,64,54,3376.0
+"Structural steel beams, Interior doors, Raised floor system",240,470,63,37,3343.0
+"Structural steel beams, Facade panels",210,410,62,38,3262.0
+"Structural steel beams, Lighting fixtures, Raised floor system",230,445,61,36,3229.0
+"Structural steel beams, Mechanical equipment",260,470,58,50,3060.0
+"Structural steel beams, Raised floor system",205,400,55,32,2913.0
+"Structural steel beams, Interior doors, Lighting fixtures",180,375,54,29,2866.0
+"Facade panels, Mechanical equipment, Interior doors, Lighting fixtures",290,475,54,57,2828.0
+"Facade panels, Interior doors, Lighting fixtures, Raised floor system",235,405,51,39,2681.0
+"Structural steel beams, Interior doors",155,330,48,25,2550.0
+"Facade panels, Mechanical equipment, Interior doors",265,430,48,53,2512.0
+"Mechanical equipment, Interior doors, Lighting fixtures, Raised floor system",285,465,47,51,2479.0
+"Structural steel beams, Lighting fixtures",145,305,46,24,2436.0
+"Facade panels, Mechanical equipment, Lighting fixtures",255,405,46,52,2398.0
+"Facade panels, Interior doors, Raised floor system",210,360,45,35,2365.0
+"Facade panels, Lighting fixtures, Raised floor system",200,335,43,34,2251.0
+"Mechanical equipment, Interior doors, Raised floor system",260,420,41,47,2163.0
+Structural steel beams,120,260,40,20,2120.0
+"Facade panels, Mechanical equipment",230,360,40,48,2082.0
+"Mechanical equipment, Lighting fixtures, Raised floor system",250,395,39,46,2049.0
+"Facade panels, Raised floor system",175,290,37,30,1935.0
+"Facade panels, Interior doors, Lighting fixtures",150,265,36,27,1888.0
+"Mechanical equipment, Raised floor system",225,350,33,42,1733.0
+"Mechanical equipment, Interior doors, Lighting fixtures",200,325,32,39,1686.0
+"Facade panels, Interior doors",125,220,30,23,1572.0
+"Interior doors, Lighting fixtures, Raised floor system",145,255,29,21,1539.0
+"Facade panels, Lighting fixtures",115,195,28,22,1458.0
+"Mechanical equipment, Interior doors",175,280,26,35,1370.0
+"Mechanical equipment, Lighting fixtures",165,255,24,34,1256.0
+"Interior doors, Raised floor system",120,210,23,17,1223.0
+Facade panels,90,150,22,18,1142.0
+"Lighting fixtures, Raised floor system",110,185,21,16,1109.0
+Mechanical equipment,140,210,18,30,940.0
+Raised floor system,85,140,15,12,793.0
+"Interior doors, Lighting fixtures",60,115,14,9,746.0
+Interior doors,35,70,8,5,430.0
+Lighting fixtures,25,45,6,4,316.0
+None,0,0,0,0,0.0

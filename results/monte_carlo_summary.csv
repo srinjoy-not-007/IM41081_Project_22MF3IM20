@@ -1,0 +1,7 @@
+metric,value
+avg_greenfield_cost,9155.823925587621
+avg_adaptive_reuse_cost,5897.701597664005
+avg_greenfield_carbon,141.66746531547363
+avg_adaptive_reuse_carbon,76.69812765915677
+prob_reuse_cheaper,1.0
+prob_reuse_lower_carbon,1.0

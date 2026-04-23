@@ -1,0 +1,7 @@
+name,individual_objective,recovery_cost,resale_or_reuse_value,carbon_benefit,risk_penalty
+Structural steel beams,2120.0,120,260,40,20
+Facade panels,1142.0,90,150,22,18
+Mechanical equipment,940.0,140,210,18,30
+Raised floor system,793.0,85,140,15,12
+Interior doors,430.0,35,70,8,5
+Lighting fixtures,316.0,25,45,6,4
