@@ -259,10 +259,6 @@ Interpretation: the optimization demo identifies high-value recoverable componen
 - The paper itself notes that further research is needed to determine robust weights and better decision methods for adaptive reuse planning.
 - This project is best understood as a software translation of the paper’s framework into simple decision-support tools.
 
-## Suggested GitHub repository title
-
-`circular-construction-planning-simulation`
-
 ## Reference
 
 Sanchez, B., & Haas, C. (2018). *Capital project planning for a circular economy*. Construction Management and Economics, 36(6), 303–312. DOI: 10.1080/01446193.2018.1435895
